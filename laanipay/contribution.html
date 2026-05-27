@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monthly Contribution — LaaniPay Ecosystem</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body>
+<canvas id="particles-canvas"></canvas>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand nav-brand" href="index.html">Laani<span>Pay</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="mlm.html">MLM Platform</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contribution.html">Contributions</a></li>
+      </ul>
+      <div class="d-flex gap-2 mt-3 mt-lg-0">
+        <a href="#" class="btn-outline-custom" data-logout>Logout</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="contribution-page">
+  <div class="container">
+
+    <!-- Header -->
+    <div class="text-center mb-5 reveal">
+      <div class="section-tag mx-auto">Monthly Contribution Platform</div>
+      <h1 class="section-title mt-3">Save Together.<br><span class="neon-text">Grow Together.</span></h1>
+      <p class="section-subtitle mx-auto">Join our structured community savings platform. Choose your monthly plan, stay consistent, and earn rewards.</p>
+    </div>
+
+    <!-- Status Card -->
+    <div class="glass-card reveal" style="padding:2rem;margin-bottom:3rem;border-color:rgba(0,255,136,0.2);">
+      <div class="row align-items-center g-4">
+        <div class="col-md-4 text-center">
+          <div style="font-size:3rem;margin-bottom:0.5rem;">💰</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0.25rem;">Current Plan</div>
+          <div style="font-weight:800;font-size:1.1rem;">Not Enrolled</div>
+        </div>
+        <div class="col-md-4 text-center">
+          <div style="font-size:3rem;margin-bottom:0.5rem;">📅</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0.25rem;">Next Payment</div>
+          <div style="font-weight:800;font-size:1.1rem;">—</div>
+        </div>
+        <div class="col-md-4 text-center">
+          <div style="font-size:3rem;margin-bottom:0.5rem;">🏆</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0.25rem;">Total Contributed</div>
+          <div style="font-weight:800;font-size:1.1rem;color:var(--neon);">₦0</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contribution Plans -->
+    <div class="mb-5">
+      <div class="text-center mb-4 reveal">
+        <h2 class="section-title">Choose Your <span class="neon-text">Contribution Plan</span></h2>
+        <p class="section-subtitle mx-auto">Select the plan that fits your financial goals. You can upgrade anytime.</p>
+      </div>
+      <div class="row g-4">
+
+        <!-- Plan 1 -->
+        <div class="col-lg-4 reveal">
+          <div class="glass-card contrib-plan-card h-100">
+            <div style="font-size:2rem;margin-bottom:1rem;">🌱</div>
+            <div style="font-size:0.8rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.5rem;">Starter Plan</div>
+            <div class="contrib-amount">₦1,000</div>
+            <div style="color:var(--text-muted);font-size:0.85rem;margin-bottom:1.5rem;">per month</div>
+            <ul style="list-style:none;padding:0;margin-bottom:2rem;text-align:left;">
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--border);font-size:0.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;"><span style="color:var(--neon);">✓</span> Monthly community pool access</li>
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--border);font-size:0.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;"><span style="color:var(--neon);">✓</span> ₦500 consistency bonus (3 months)</li>
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--border);font-size:0.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;"><span style="color:var(--neon);">✓</span> Financial discipline tracker</li>
+              <li style="padding:0.5rem 0;font-size:0.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;"><span style="color:var(--neon);">✓</span> Community contribution badge</li>
+            </ul>
+            <button class="btn-outline-custom btn-full contrib-select-btn"
+              data-amount="1000" data-plan="starter"
+              style="justify-content:center;">
+              Select Starter Plan
+            </button>
+          </div>
+        </div>
+
+        <!-- Plan 2 (Featured) -->
+        <div class="col-lg-4 reveal">
+          <div class="glass-card contrib-plan-card h-100" style="border-color:var(--neon);position:relative;box-shadow:var(--shadow-neon);">
+            <div style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);">
+              <span style="background:var(--gradient-neon);color:#000;padding:0.3rem 1.2rem;border-radius:50px;font-size:0.75rem;font-weight:800;white-space:nowrap;">🔥 Most Popular</span>
+            </div>
+            <div style="font-size:2rem;margin-bottom:1rem;margin-top:0.5rem;">🚀</div>
+            <div style="font-size:0.8rem;color:var(--neon);font-weight:600;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.5rem;">Growth Plan</div>
+            <div class="contrib-amount">₦2,000</div>
+            <div style="color:var(--text-muted);font-size:0.85rem;margin-bottom:1.5rem;">per month</div>
+            <ul style="list-style:none;padding:0;margin-bottom:2rem;text-align:left;">
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--border);font-size:0.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;"><span style="color:var(--neon);">✓</span> Everything in Starter</li>
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--border);font-size:0.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;"><span style="color:var(--neon);">✓</span> ₦1,500 consistency bonus (3 months)</li>
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--border);font-size:0.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;"><span style="color:var(--neon);">✓</span> Priority in rotation payout</li>
+              <li style="padding:0.5rem 0;font-size:0.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;"><span style="color:var(--neon);">✓</span> Growth member status</li>
+            </ul>
+            <button class="btn-neon-custom btn-full contrib-select-btn"
+              data-amount="2000" data-plan="growth"
+              style="justify-content:center;">
+              Select Growth Plan
+            </button>
+          </div>
+        </div>
+
+        <!-- Plan 3 -->
+        <div class="col-lg-4 reveal">
+          <div class="glass-card contrib-plan-card h-100">
+            <div style="font-size:2rem;margin-bottom:1rem;">👑</div>
+            <div style="font-size:0.8rem;color:#fbbf24;font-weight:600;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.5rem;">Premium Plan</div>
+            <div class="contrib-amount" style="background:linear-gradient(135deg,#fbbf24,#f59e0b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">₦5,000</div>
+            <div style="color:var(--text-muted);font-size:0.85rem;margin-bottom:1.5rem;">per month</div>
+            <ul style="list-style:none;padding:0;margin-bottom:2rem;text-align:left;">
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--border);font-size:0.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;"><span style="color:#fbbf24;">✓</span> Everything in Growth</li>
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--border);font-size:0.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;"><span style="color:#fbbf24;">✓</span> ₦5,000 consistency bonus (3 months)</li>
+              <li style="padding:0.5rem 0;border-bottom:1px solid var(--border);font-size:0.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;"><span style="color:#fbbf24;">✓</span> First in rotation payout queue</li>
+              <li style="padding:0.5rem 0;font-size:0.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;"><span style="color:#fbbf24;">✓</span> Premium VIP member status</li>
+            </ul>
+            <button class="btn-primary-custom btn-full contrib-select-btn"
+              data-amount="5000" data-plan="premium"
+              style="justify-content:center;background:linear-gradient(135deg,#f59e0b,#d97706);">
+              Select Premium Plan
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contribution History & Progress -->
+    <div class="row g-4 mb-5">
+      <div class="col-lg-6 reveal">
+        <div class="glass-card" style="padding:2rem;height:100%;">
+          <h5 style="font-weight:700;margin-bottom:1.5rem;">📊 Monthly Progress</h5>
+          <div style="margin-bottom:1.5rem;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+              <span style="font-size:0.85rem;font-weight:600;">January 2025</span>
+              <span style="font-size:0.85rem;color:var(--text-muted);">0%</span>
+            </div>
+            <div class="progress-custom"><div class="progress-bar-custom" data-width="0"></div></div>
+          </div>
+          <div style="margin-bottom:1.5rem;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+              <span style="font-size:0.85rem;font-weight:600;">February 2025</span>
+              <span style="font-size:0.85rem;color:var(--text-muted);">0%</span>
+            </div>
+            <div class="progress-custom"><div class="progress-bar-custom" data-width="0"></div></div>
+          </div>
+          <div style="margin-bottom:1.5rem;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+              <span style="font-size:0.85rem;font-weight:600;">March 2025</span>
+              <span style="font-size:0.85rem;color:var(--text-muted);">0%</span>
+            </div>
+            <div class="progress-custom"><div class="progress-bar-custom" data-width="0"></div></div>
+          </div>
+          <div style="text-align:center;padding:1rem;background:rgba(0,255,136,0.05);border:1px solid rgba(0,255,136,0.1);border-radius:10px;">
+            <div style="font-size:0.8rem;color:var(--text-muted);">Enroll in a plan to start tracking</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="glass-card" style="padding:2rem;height:100%;">
+          <h5 style="font-weight:700;margin-bottom:1.5rem;">📋 Contribution History</h5>
+          <div style="text-align:center;padding:3rem 1rem;color:var(--text-muted);">
+            <div style="font-size:3rem;margin-bottom:1rem;opacity:0.4;">📭</div>
+            <div style="font-weight:600;margin-bottom:0.5rem;">No contributions yet</div>
+            <div style="font-size:0.85rem;">Select a plan above to get started.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Community Stats -->
+    <div class="glass-card reveal" style="padding:2.5rem;margin-bottom:3rem;background:linear-gradient(135deg,rgba(0,255,136,0.05) 0%,rgba(0,80,255,0.05) 100%);border-color:rgba(0,255,136,0.2);">
+      <div class="text-center mb-4">
+        <h4 style="font-weight:800;">🌍 Community Contribution Status</h4>
+        <p style="color:var(--text-muted);font-size:0.88rem;">LaaniPay contribution community — growing stronger every month.</p>
+      </div>
+      <div class="row g-3 text-center">
+        <div class="col-6 col-md-3">
+          <div style="font-size:2rem;font-weight:800;color:var(--neon);" data-target="3200" data-suffix="+">0</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);">Active Contributors</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div style="font-size:2rem;font-weight:800;color:#60a5fa;">₦<span data-target="8" data-suffix="M+">0</span></div>
+          <div style="font-size:0.8rem;color:var(--text-muted);">Total Contributed</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div style="font-size:2rem;font-weight:800;color:#c084fc;" data-target="97" data-suffix="%">0</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);">On-time Payment Rate</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div style="font-size:2rem;font-weight:800;color:#fbbf24;" data-target="1200" data-suffix="+">0</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);">Rewards Paid Out</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/dashboard.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const user = JSON.parse(localStorage.getItem('laanipay_user') || 'null');
+    if (!user) window.location.href = 'login.html';
+    else if (!user.activated) window.location.href = 'payment.html';
+  });
+</script>
+</body>
+</html>

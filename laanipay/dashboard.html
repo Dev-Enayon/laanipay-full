@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — LaaniPay Ecosystem</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body>
+<canvas id="particles-canvas"></canvas>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand nav-brand" href="index.html">Laani<span>Pay</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link active" href="dashboard.html">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="mlm.html">MLM Platform</a></li>
+        <li class="nav-item"><a class="nav-link" href="contribution.html">Contributions</a></li>
+      </ul>
+      <div class="d-flex gap-2 mt-3 mt-lg-0 align-items-center">
+        <span style="font-size:0.85rem;color:var(--text-muted);" data-user-first></span>
+        <a href="#" class="btn-outline-custom" data-logout>Logout</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="dashboard-page">
+  <div class="container">
+
+    <!-- Welcome Card -->
+    <div class="welcome-card reveal">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h2>Welcome back, <span data-user-first>User</span>! 👋</h2>
+          <p>Your LaaniPay account is active. Explore your platforms and grow your earnings.</p>
+          <div class="d-flex gap-3 mt-3 flex-wrap">
+            <span style="background:rgba(255,255,255,0.15);padding:0.3rem 1rem;border-radius:50px;font-size:0.8rem;font-weight:600;">
+              🆔 ID: <span data-user-id>—</span>
+            </span>
+            <span style="background:rgba(0,255,136,0.2);color:#00ff88;padding:0.3rem 1rem;border-radius:50px;font-size:0.8rem;font-weight:600;">
+              ✅ Account Active
+            </span>
+          </div>
+        </div>
+        <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+          <div style="font-size:0.8rem;color:rgba(255,255,255,0.6);">Member since</div>
+          <div style="font-weight:700;" id="dash-join-date">—</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Row -->
+    <div class="row g-3 mb-4">
+      <div class="col-lg-3 col-md-6 reveal">
+        <div class="glass-card dashboard-stat-card">
+          <div class="d-flex justify-content-between align-items-start">
+            <div>
+              <div style="font-size:0.75rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.5rem;">Wallet Balance</div>
+              <div class="stat-value text-neon" id="dash-balance">₦0</div>
+            </div>
+            <div class="stat-icon">💰</div>
+          </div>
+          <div class="stat-label">Available funds</div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 reveal">
+        <div class="glass-card dashboard-stat-card">
+          <div class="d-flex justify-content-between align-items-start">
+            <div>
+              <div style="font-size:0.75rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.5rem;">Total Earnings</div>
+              <div class="stat-value" style="color:#60a5fa;" id="dash-earnings">₦0</div>
+            </div>
+            <div class="stat-icon">📈</div>
+          </div>
+          <div class="stat-label">Lifetime earnings</div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 reveal">
+        <div class="glass-card dashboard-stat-card">
+          <div class="d-flex justify-content-between align-items-start">
+            <div>
+              <div style="font-size:0.75rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.5rem;">Referrals</div>
+              <div class="stat-value" style="color:#c084fc;" id="dash-referrals">0</div>
+            </div>
+            <div class="stat-icon">👥</div>
+          </div>
+          <div class="stat-label">Team members</div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 reveal">
+        <div class="glass-card dashboard-stat-card">
+          <div class="d-flex justify-content-between align-items-start">
+            <div>
+              <div style="font-size:0.75rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.5rem;">Rank</div>
+              <div class="stat-value" style="color:#fbbf24;">🥉</div>
+            </div>
+            <div class="stat-icon">🏆</div>
+          </div>
+          <div class="stat-label">Marketer</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Platform Cards -->
+    <div class="row g-4 mb-4">
+      <div class="col-lg-6 reveal">
+        <div class="glass-card platform-card mlm-card h-100" onclick="window.location.href='mlm.html'"
+          style="cursor:pointer;border-color:rgba(0,80,255,0.3);">
+          <div class="platform-icon">🌐</div>
+          <h4>MLM Network Platform</h4>
+          <p>Build your referral network, earn bonuses at every level, and climb through leadership ranks to unlock bigger rewards.</p>
+          <div class="d-flex gap-2 justify-content-center flex-wrap mb-3">
+            <span class="badge-neon">Binary System</span>
+            <span style="background:rgba(0,80,255,0.15);color:#60a5fa;border:1px solid rgba(0,80,255,0.3);padding:0.2rem 0.7rem;border-radius:50px;font-size:0.75rem;font-weight:600;">5 Ranks</span>
+            <span style="background:rgba(120,80,255,0.15);color:#c084fc;border:1px solid rgba(120,80,255,0.3);padding:0.2rem 0.7rem;border-radius:50px;font-size:0.75rem;font-weight:600;">Monthly Bonus</span>
+          </div>
+          <a href="mlm.html" class="btn-primary-custom" style="justify-content:center;width:100%;">
+            Enter MLM Platform →
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="glass-card platform-card contrib-card h-100" onclick="window.location.href='contribution.html'"
+          style="cursor:pointer;border-color:rgba(0,255,136,0.2);">
+          <div class="platform-icon" style="background:rgba(0,255,136,0.15);">💰</div>
+          <h4>Monthly Contribution Platform</h4>
+          <p>Join a structured savings community. Choose your monthly plan, contribute consistently, and earn rewards over time.</p>
+          <div class="d-flex gap-2 justify-content-center flex-wrap mb-3">
+            <span class="badge-neon">₦1K–₦5K Plans</span>
+            <span style="background:rgba(0,80,255,0.15);color:#60a5fa;border:1px solid rgba(0,80,255,0.3);padding:0.2rem 0.7rem;border-radius:50px;font-size:0.75rem;font-weight:600;">Community Pool</span>
+            <span style="background:rgba(0,255,136,0.1);color:#00ff88;border:1px solid rgba(0,255,136,0.3);padding:0.2rem 0.7rem;border-radius:50px;font-size:0.75rem;font-weight:600;">Rewards</span>
+          </div>
+          <a href="contribution.html" class="btn-neon-custom" style="justify-content:center;width:100%;">
+            Enter Contribution Platform →
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Referral Section -->
+    <div class="glass-card reveal" style="padding:2rem;margin-bottom:2rem;">
+      <div class="row align-items-center g-3">
+        <div class="col-lg-5">
+          <h5 style="font-weight:700;margin-bottom:0.5rem;">🔗 Your Referral Link</h5>
+          <p style="color:var(--text-muted);font-size:0.85rem;margin:0;">Share your link and earn ₦500 for every person who activates.</p>
+        </div>
+        <div class="col-lg-7">
+          <div style="display:flex;gap:8px;align-items:center;">
+            <input type="text" id="referral-link" readonly
+              style="flex:1;padding:0.7rem 1rem;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:10px;color:var(--text-muted);font-size:0.8rem;outline:none;font-family:'Poppins',sans-serif;" />
+            <button id="copy-ref" class="btn-primary-custom" style="padding:0.7rem 1.2rem;white-space:nowrap;">Copy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="glass-card reveal" style="padding:2rem;">
+      <h5 style="font-weight:700;margin-bottom:1.5rem;">⚡ Quick Actions</h5>
+      <div class="row g-3">
+        <div class="col-6 col-lg-3">
+          <button onclick="showToast('Airtime purchase coming soon!','info')"
+            style="width:100%;padding:1.2rem 0.5rem;background:rgba(0,80,255,0.1);border:1px solid rgba(0,80,255,0.2);border-radius:12px;color:#fff;cursor:pointer;transition:all 0.3s;font-family:'Poppins',sans-serif;"
+            onmouseover="this.style.background='rgba(0,80,255,0.2)'" onmouseout="this.style.background='rgba(0,80,255,0.1)'">
+            <div style="font-size:1.5rem;margin-bottom:0.5rem;">📱</div>
+            <div style="font-size:0.8rem;font-weight:600;">Buy Airtime</div>
+          </button>
+        </div>
+        <div class="col-6 col-lg-3">
+          <button onclick="showToast('Data purchase coming soon!','info')"
+            style="width:100%;padding:1.2rem 0.5rem;background:rgba(0,255,136,0.08);border:1px solid rgba(0,255,136,0.2);border-radius:12px;color:#fff;cursor:pointer;transition:all 0.3s;font-family:'Poppins',sans-serif;"
+            onmouseover="this.style.background='rgba(0,255,136,0.15)'" onmouseout="this.style.background='rgba(0,255,136,0.08)'">
+            <div style="font-size:1.5rem;margin-bottom:0.5rem;">📶</div>
+            <div style="font-size:0.8rem;font-weight:600;">Buy Data</div>
+          </button>
+        </div>
+        <div class="col-6 col-lg-3">
+          <button onclick="window.location.href='mlm.html'"
+            style="width:100%;padding:1.2rem 0.5rem;background:rgba(120,80,255,0.1);border:1px solid rgba(120,80,255,0.2);border-radius:12px;color:#fff;cursor:pointer;transition:all 0.3s;font-family:'Poppins',sans-serif;"
+            onmouseover="this.style.background='rgba(120,80,255,0.2)'" onmouseout="this.style.background='rgba(120,80,255,0.1)'">
+            <div style="font-size:1.5rem;margin-bottom:0.5rem;">🌐</div>
+            <div style="font-size:0.8rem;font-weight:600;">My Network</div>
+          </button>
+        </div>
+        <div class="col-6 col-lg-3">
+          <button onclick="showToast('Withdrawal coming soon!','info')"
+            style="width:100%;padding:1.2rem 0.5rem;background:rgba(251,191,36,0.1);border:1px solid rgba(251,191,36,0.2);border-radius:12px;color:#fff;cursor:pointer;transition:all 0.3s;font-family:'Poppins',sans-serif;"
+            onmouseover="this.style.background='rgba(251,191,36,0.2)'" onmouseout="this.style.background='rgba(251,191,36,0.1)'">
+            <div style="font-size:1.5rem;margin-bottom:0.5rem;">💸</div>
+            <div style="font-size:0.8rem;font-weight:600;">Withdraw</div>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

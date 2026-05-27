@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activate Account — LaaniPay Ecosystem</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body>
+<canvas id="particles-canvas"></canvas>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand nav-brand" href="index.html">Laani<span>Pay</span></a>
+    <div class="ms-auto">
+      <a href="#" class="btn-outline-custom" data-logout>Logout</a>
+    </div>
+  </div>
+</nav>
+
+<section class="auth-page">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-6 col-md-8">
+        <div class="auth-card payment-card">
+
+          <!-- Header -->
+          <div class="text-center mb-4">
+            <div style="font-size:3rem;margin-bottom:0.75rem;animation:float 3s ease-in-out infinite;">💳</div>
+            <div class="auth-logo">Account Activation</div>
+            <p class="auth-subtitle">One payment. Lifetime access to all LaaniPay platforms.</p>
+          </div>
+
+          <!-- User Info -->
+          <div style="background:rgba(0,80,255,0.08);border:1px solid rgba(0,80,255,0.2);border-radius:12px;padding:1rem 1.25rem;margin-bottom:1.5rem;">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+              <div>
+                <div style="font-size:0.75rem;color:var(--text-muted);margin-bottom:2px;">Activating account for</div>
+                <div style="font-weight:700;font-size:0.95rem;" id="user-name-display">Loading...</div>
+                <div style="font-size:0.8rem;color:var(--text-muted);" id="user-email-display">—</div>
+              </div>
+              <span class="badge-neon">Pending Activation</span>
+            </div>
+          </div>
+
+          <!-- Amount -->
+          <div style="text-align:center;margin-bottom:2rem;">
+            <div style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.5rem;">Activation Fee</div>
+            <div class="payment-amount">₦1,500</div>
+            <div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.5rem;">One-time · Non-refundable · Instant activation</div>
+          </div>
+
+          <!-- What you get -->
+          <div style="margin-bottom:2rem;">
+            <div style="font-size:0.85rem;font-weight:700;color:var(--text-muted);margin-bottom:1rem;text-transform:uppercase;letter-spacing:0.05em;">What you unlock:</div>
+            <div class="row g-2">
+              <div class="col-6">
+                <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:10px;padding:0.75rem;text-align:center;font-size:0.8rem;">
+                  <div style="font-size:1.3rem;margin-bottom:0.3rem;">📡</div>
+                  <div style="font-weight:600;">Telecom Services</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:10px;padding:0.75rem;text-align:center;font-size:0.8rem;">
+                  <div style="font-size:1.3rem;margin-bottom:0.3rem;">🌐</div>
+                  <div style="font-weight:600;">MLM Platform</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:10px;padding:0.75rem;text-align:center;font-size:0.8rem;">
+                  <div style="font-size:1.3rem;margin-bottom:0.3rem;">💰</div>
+                  <div style="font-weight:600;">Contributions</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:10px;padding:0.75rem;text-align:center;font-size:0.8rem;">
+                  <div style="font-size:1.3rem;margin-bottom:0.3rem;">🔗</div>
+                  <div style="font-weight:600;">Referral System</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pay Buttons -->
+          <button id="pay-btn" class="btn-primary-custom btn-full mb-3"
+            style="padding:1rem;font-size:1rem;justify-content:center;gap:10px;">
+            <span>🔐</span> Pay ₦1,500 with Paystack
+          </button>
+
+          <button id="demo-pay-btn" class="btn-neon-custom btn-full mb-3"
+            style="justify-content:center;gap:8px;font-size:0.9rem;">
+            ⚡ Demo Activate (Test Mode)
+          </button>
+
+          <!-- Security Badges -->
+          <div class="security-badges">
+            <div class="security-badge"><span>🔒</span> SSL Secured</div>
+            <div class="security-badge"><span>✅</span> Paystack Verified</div>
+            <div class="security-badge"><span>⚡</span> Instant Access</div>
+          </div>
+
+          <div style="text-align:center;margin-top:1.5rem;">
+            <small style="color:var(--text-dim);font-size:0.75rem;">
+              Secured by Paystack · CBN Licensed · 256-bit Encryption
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/paystack.js"></script>
+</body>
+</html>

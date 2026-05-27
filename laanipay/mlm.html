@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MLM Platform — LaaniPay Ecosystem</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body>
+<canvas id="particles-canvas"></canvas>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand nav-brand" href="index.html">Laani<span>Pay</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link active" href="mlm.html">MLM Platform</a></li>
+        <li class="nav-item"><a class="nav-link" href="contribution.html">Contributions</a></li>
+      </ul>
+      <div class="d-flex gap-2 mt-3 mt-lg-0">
+        <a href="#" class="btn-outline-custom" data-logout>Logout</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="mlm-page">
+  <div class="container">
+
+    <!-- Header -->
+    <div class="text-center mb-5 reveal">
+      <div class="section-tag mx-auto">MLM Network Platform</div>
+      <h1 class="section-title mt-3">Build Your Network.<br><span>Grow Your Income.</span></h1>
+      <p class="section-subtitle mx-auto">Our binary compensation system rewards you at every level. The more you grow your team, the more you earn.</p>
+    </div>
+
+    <!-- My Network Stats -->
+    <div class="glass-card reveal" style="padding:2rem;margin-bottom:3rem;border-color:rgba(0,80,255,0.3);">
+      <h5 style="font-weight:700;margin-bottom:1.5rem;">📊 My Network Overview</h5>
+      <div class="row g-3 text-center">
+        <div class="col-6 col-md-3">
+          <div style="font-size:2rem;font-weight:800;color:var(--neon);">0</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);">Direct Referrals</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div style="font-size:2rem;font-weight:800;color:#60a5fa;">0</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);">Total Team Size</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div style="font-size:2rem;font-weight:800;color:#c084fc;">₦0</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);">MLM Earnings</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div style="font-size:2rem;font-weight:800;color:#fbbf24;">Marketer</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);">Current Rank</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Plans -->
+    <div class="mb-5">
+      <div class="text-center mb-4 reveal">
+        <h2 class="section-title">Compensation <span>Plans</span></h2>
+      </div>
+
+      <!-- Basic Plan -->
+      <div class="glass-card reveal" style="padding:2rem 2.5rem;margin-bottom:2rem;">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-4">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:1rem;">
+              <div style="width:50px;height:50px;background:rgba(0,80,255,0.2);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;">📋</div>
+              <div>
+                <div class="badge-neon" style="margin-bottom:4px;">BASIC PLAN</div>
+                <h4 style="font-weight:800;margin:0;">Starter Earnings</h4>
+              </div>
+            </div>
+            <p style="color:var(--text-muted);font-size:0.88rem;line-height:1.7;">Perfect for new members building their first referral network. Earn on every direct referral you bring in.</p>
+          </div>
+          <div class="col-lg-8">
+            <div class="row g-3">
+              <div class="col-md-4">
+                <div style="background:rgba(0,80,255,0.1);border:1px solid rgba(0,80,255,0.2);border-radius:12px;padding:1.2rem;text-align:center;">
+                  <div style="font-size:1.5rem;margin-bottom:0.5rem;">1️⃣</div>
+                  <div style="font-weight:700;margin-bottom:0.25rem;">Stage 1</div>
+                  <div style="font-size:1.3rem;font-weight:800;color:var(--neon);">₦500</div>
+                  <div style="font-size:0.75rem;color:var(--text-muted);">Per direct referral</div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div style="background:rgba(0,80,255,0.1);border:1px solid rgba(0,80,255,0.2);border-radius:12px;padding:1.2rem;text-align:center;">
+                  <div style="font-size:1.5rem;margin-bottom:0.5rem;">2️⃣</div>
+                  <div style="font-weight:700;margin-bottom:0.25rem;">Stage 2</div>
+                  <div style="font-size:1.3rem;font-weight:800;color:var(--neon);">₦200</div>
+                  <div style="font-size:0.75rem;color:var(--text-muted);">Indirect level 2</div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div style="background:rgba(0,80,255,0.1);border:1px solid rgba(0,80,255,0.2);border-radius:12px;padding:1.2rem;text-align:center;">
+                  <div style="font-size:1.5rem;margin-bottom:0.5rem;">3️⃣</div>
+                  <div style="font-weight:700;margin-bottom:0.25rem;">Stage 3</div>
+                  <div style="font-size:1.3rem;font-weight:800;color:var(--neon);">₦100</div>
+                  <div style="font-size:0.75rem;color:var(--text-muted);">Indirect level 3</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pro Plan -->
+      <div class="glass-card reveal" style="padding:2rem 2.5rem;margin-bottom:2rem;border-color:var(--primary);">
+        <div style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);">
+          <span style="background:var(--gradient-blue);color:#fff;padding:0.3rem 1.5rem;border-radius:50px;font-size:0.8rem;font-weight:700;white-space:nowrap;">⭐ PRO PLAN — Most Rewarding</span>
+        </div>
+        <div class="text-center mb-3 mt-2">
+          <h4 style="font-weight:800;">Leadership Rank Rewards</h4>
+          <p style="color:var(--text-muted);font-size:0.88rem;">Climb the ranks and unlock massive monthly bonuses and incentives.</p>
+        </div>
+        <div class="row g-3">
+          <div class="col-6 col-md reveal">
+            <div class="glass-card rank-card">
+              <span class="rank-icon">🥉</span>
+              <div class="rank-name">Marketer</div>
+              <div class="rank-earning">₦5,000/mo</div>
+              <div style="font-size:0.75rem;color:var(--text-muted);margin-top:0.25rem;">5+ referrals</div>
+            </div>
+          </div>
+          <div class="col-6 col-md reveal">
+            <div class="glass-card rank-card" style="border-color:rgba(96,165,250,0.3);">
+              <span class="rank-icon">🥈</span>
+              <div class="rank-name">Manager</div>
+              <div class="rank-earning" style="color:#60a5fa;">₦15,000/mo</div>
+              <div style="font-size:0.75rem;color:var(--text-muted);margin-top:0.25rem;">20+ team</div>
+            </div>
+          </div>
+          <div class="col-6 col-md reveal">
+            <div class="glass-card rank-card" style="border-color:rgba(192,132,252,0.3);">
+              <span class="rank-icon">🥇</span>
+              <div class="rank-name">Director</div>
+              <div class="rank-earning" style="color:#c084fc;">₦50,000/mo</div>
+              <div style="font-size:0.75rem;color:var(--text-muted);margin-top:0.25rem;">50+ team</div>
+            </div>
+          </div>
+          <div class="col-6 col-md reveal">
+            <div class="glass-card rank-card" style="border-color:rgba(251,100,100,0.3);">
+              <span class="rank-icon">💎</span>
+              <div class="rank-name">Ruby Director</div>
+              <div class="rank-earning" style="color:#fb6464;">₦150,000/mo</div>
+              <div style="font-size:0.75rem;color:var(--text-muted);margin-top:0.25rem;">150+ team</div>
+            </div>
+          </div>
+          <div class="col-6 col-md reveal">
+            <div class="glass-card rank-card" style="border-color:rgba(251,191,36,0.3);">
+              <span class="rank-icon">👑</span>
+              <div class="rank-name">Diamond Director</div>
+              <div class="rank-earning" style="color:#fbbf24;">₦500,000/mo</div>
+              <div style="font-size:0.75rem;color:var(--text-muted);margin-top:0.25rem;">500+ team</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Monthly Verification Plan -->
+      <div class="glass-card reveal" style="padding:2rem 2.5rem;">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:1rem;">
+              <div style="width:50px;height:50px;background:rgba(0,255,136,0.15);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;">📅</div>
+              <div>
+                <span class="badge-neon" style="margin-bottom:4px;">MONTHLY VERIFICATION</span>
+                <h4 style="font-weight:800;margin:0;">Stay Active, Earn More</h4>
+              </div>
+            </div>
+            <p style="color:var(--text-muted);font-size:0.88rem;line-height:1.7;">Verify your account monthly to receive rank bonuses, team performance incentives, and exclusive leadership rewards.</p>
+            <button class="btn-neon-custom mt-2" onclick="showToast('Verification feature coming soon!','info')">
+              Verify This Month →
+            </button>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div style="background:rgba(0,255,136,0.05);border:1px solid rgba(0,255,136,0.15);border-radius:12px;padding:1.2rem;">
+                  <div style="font-weight:700;margin-bottom:0.75rem;display:flex;align-items:center;gap:8px;"><span>📊</span> Rank Earnings</div>
+                  <ul style="list-style:none;padding:0;margin:0;font-size:0.85rem;color:var(--text-muted);">
+                    <li style="padding:0.3rem 0;border-bottom:1px solid var(--border);">Marketer → ₦5,000</li>
+                    <li style="padding:0.3rem 0;border-bottom:1px solid var(--border);">Manager → ₦15,000</li>
+                    <li style="padding:0.3rem 0;">Director+ → ₦50,000+</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div style="background:rgba(0,80,255,0.05);border:1px solid rgba(0,80,255,0.15);border-radius:12px;padding:1.2rem;">
+                  <div style="font-weight:700;margin-bottom:0.75rem;display:flex;align-items:center;gap:8px;"><span>👥</span> Team Bonuses</div>
+                  <ul style="list-style:none;padding:0;margin:0;font-size:0.85rem;color:var(--text-muted);">
+                    <li style="padding:0.3rem 0;border-bottom:1px solid var(--border);">10 actives → ₦3,000</li>
+                    <li style="padding:0.3rem 0;border-bottom:1px solid var(--border);">50 actives → ₦15,000</li>
+                    <li style="padding:0.3rem 0;">100 actives → ₦40,000</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center reveal" style="padding:3rem 0;">
+      <h3 style="font-weight:800;margin-bottom:1rem;">Ready to Build Your Network?</h3>
+      <p style="color:var(--text-muted);margin-bottom:2rem;">Share your referral link and start earning today.</p>
+      <a href="dashboard.html" class="btn-primary-custom" style="padding:0.9rem 2.5rem;font-size:1rem;">
+        Go to Dashboard →
+      </a>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/dashboard.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const user = JSON.parse(localStorage.getItem('laanipay_user') || 'null');
+    if (!user) window.location.href = 'login.html';
+    else if (!user.activated) window.location.href = 'payment.html';
+  });
+</script>
+</body>
+</html>

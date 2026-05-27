@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LaaniPay Ecosystem — Experience More. Experience The Best.</title>
+  <meta name="description" content="LaaniPay is a digital financial ecosystem combining telecom services, MLM earning system, and monthly contributions." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body>
+
+<canvas id="particles-canvas"></canvas>
+
+<!-- ── Navbar ─────────────────────────────────────────────── -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand nav-brand" href="index.html">Laani<span>Pay</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto" id="guest-nav">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#how">How It Works</a></li>
+      </ul>
+      <ul class="navbar-nav mx-auto d-none" id="auth-nav">
+        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="mlm.html">MLM</a></li>
+        <li class="nav-item"><a class="nav-link" href="contribution.html">Contribution</a></li>
+      </ul>
+      <div class="d-flex gap-2 mt-3 mt-lg-0" id="guest-btns">
+        <a href="login.html" class="btn-outline-custom">Login</a>
+        <a href="signup.html" class="btn-primary-custom">Sign Up</a>
+      </div>
+      <div class="d-flex gap-2 mt-3 mt-lg-0 d-none" id="auth-btns">
+        <a href="#" class="btn-outline-custom" data-logout>Logout</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ── Hero ───────────────────────────────────────────────── -->
+<section class="hero-section" id="home">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <div class="hero-tag">🚀 Africa's Fastest Growing Fintech Ecosystem</div>
+        <h1 class="hero-title">
+          Welcome to<br>
+          <span class="highlight">LaaniPay</span><br>
+          Ecosystem
+        </h1>
+        <p class="hero-subtitle">Experience More. Experience The Best. — Your gateway to telecom services, MLM earnings, and community contributions.</p>
+        <div class="hero-buttons d-flex gap-3 flex-wrap">
+          <a href="signup.html" class="btn-primary-custom">Get Started →</a>
+          <a href="#about" class="btn-neon-custom">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-value"><span data-target="15000" data-suffix="+">0</span></div>
+            <div class="hero-stat-label">Active Users</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value"><span data-target="500" data-suffix="M+">0</span></div>
+            <div class="hero-stat-label">₦ Distributed</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value"><span data-target="36" data-suffix="">0</span></div>
+            <div class="hero-stat-label">States Covered</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="hero-visual">
+          <div class="hero-card-float">
+            <div class="hero-card-icon">💳</div>
+            <h5 style="font-weight:700;margin-bottom:0.5rem">LaaniPay Dashboard</h5>
+            <p style="color:rgba(255,255,255,0.55);font-size:0.85rem;margin-bottom:1.5rem">Your financial hub — all in one place.</p>
+            <div class="d-flex gap-2 flex-wrap">
+              <span class="badge-neon">MLM Earnings</span>
+              <span style="background:rgba(0,80,255,0.15);color:#60a5fa;border:1px solid rgba(0,80,255,0.3);padding:0.2rem 0.7rem;border-radius:50px;font-size:0.75rem;font-weight:600;">Telecom</span>
+              <span style="background:rgba(120,80,255,0.15);color:#c084fc;border:1px solid rgba(120,80,255,0.3);padding:0.2rem 0.7rem;border-radius:50px;font-size:0.75rem;font-weight:600;">Savings</span>
+            </div>
+            <div class="divider"></div>
+            <div class="d-flex justify-content-between align-items-center">
+              <span style="color:rgba(255,255,255,0.5);font-size:0.8rem">Total Balance</span>
+              <span style="font-size:1.3rem;font-weight:800;color:#00ff88">₦ 48,500</span>
+            </div>
+          </div>
+          <div class="floating-badge badge-1">
+            <span style="color:#00ff88">📈</span>
+            <span>+₦12,000 this week</span>
+          </div>
+          <div class="floating-badge badge-2">
+            <span>👥</span>
+            <span>5 new referrals</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── About ──────────────────────────────────────────────── -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 reveal">
+        <div class="section-tag">About LaaniPay</div>
+        <h2 class="section-title">What is <span>LaaniPay</span> Ecosystem?</h2>
+        <p class="section-subtitle">LaaniPay is a fintech ecosystem designed to empower digital entrepreneurs through telecom services, network marketing opportunities, and structured monthly contribution programs.</p>
+        <div class="mt-4">
+          <a href="signup.html" class="btn-primary-custom">Join Now →</a>
+        </div>
+      </div>
+      <div class="col-lg-7 reveal">
+        <div class="about-feature">
+          <div class="about-feature-icon">📡</div>
+          <div class="about-feature-text">
+            <h6>Telecom Services</h6>
+            <p>Buy airtime, data, pay utility bills, and access digital services all from one platform at the best rates.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon">🌐</div>
+          <div class="about-feature-text">
+            <h6>MLM Earning System</h6>
+            <p>Build your network, earn referral bonuses, and climb leadership ranks with our binary compensation system.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon">💰</div>
+          <div class="about-feature-text">
+            <h6>Monthly Contribution Platform</h6>
+            <p>Join a structured savings community, build financial discipline, and earn rewards on your contributions.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon">🚀</div>
+          <div class="about-feature-text">
+            <h6>Financial Empowerment</h6>
+            <p>We're on a mission to reduce poverty in Africa by creating real financial opportunities for every Nigerian.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Services ───────────────────────────────────────────── -->
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-tag">Our Services</div>
+      <h2 class="section-title">Everything You Need to <span>Grow Financially</span></h2>
+      <p class="section-subtitle mx-auto">Three powerful platforms working together to maximize your financial potential.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 reveal">
+        <div class="glass-card service-card h-100">
+          <div class="service-icon blue">📡</div>
+          <h4>Telecom Services</h4>
+          <p>Access all your telecom needs at competitive prices. Buy airtime, data bundles, and pay bills instantly.</p>
+          <ul class="service-features">
+            <li>Airtime for all networks</li>
+            <li>Data subscription bundles</li>
+            <li>Utility bill payments</li>
+            <li>Digital services & top-ups</li>
+            <li>Instant processing</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-4 reveal">
+        <div class="glass-card service-card h-100" style="border-color:rgba(0,80,255,0.3);">
+          <div style="position:absolute;top:16px;right:16px;" class="badge-neon">Most Popular</div>
+          <div class="service-icon neon">🌐</div>
+          <h4>MLM Network Platform</h4>
+          <p>Build a powerful network and earn passive income through our structured binary compensation system.</p>
+          <ul class="service-features">
+            <li>Binary compensation system</li>
+            <li>Direct referral bonuses</li>
+            <li>Team growth incentives</li>
+            <li>Leadership rank rewards</li>
+            <li>Monthly verification bonuses</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-4 reveal">
+        <div class="glass-card service-card h-100">
+          <div class="service-icon purple">💰</div>
+          <h4>Monthly Contribution</h4>
+          <p>Join our structured community savings platform and build wealth through disciplined monthly contributions.</p>
+          <ul class="service-features">
+            <li>₦1,000 / ₦2,000 / ₦5,000 plans</li>
+            <li>Community savings system</li>
+            <li>Financial discipline rewards</li>
+            <li>Monthly progress tracking</li>
+            <li>Reward opportunities</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── How It Works ───────────────────────────────────────── -->
+<section class="how-section" id="how">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-tag">How It Works</div>
+      <h2 class="section-title">Get Started in <span>4 Simple Steps</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6 reveal">
+        <div class="glass-card step-card">
+          <div class="step-connector d-none d-lg-block"></div>
+          <div class="step-number">1</div>
+          <h5>Create Account</h5>
+          <p>Sign up with your email and personal details to create your LaaniPay account.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 reveal">
+        <div class="glass-card step-card">
+          <div class="step-connector d-none d-lg-block"></div>
+          <div class="step-number">2</div>
+          <h5>Pay ₦1,500 Activation</h5>
+          <p>Complete a one-time ₦1,500 activation fee to unlock full platform access.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 reveal">
+        <div class="glass-card step-card">
+          <div class="step-connector d-none d-lg-block"></div>
+          <div class="step-number">3</div>
+          <h5>Access Dashboard</h5>
+          <p>Enter your personal dashboard to view your earnings, referrals, and account stats.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 reveal">
+        <div class="glass-card step-card">
+          <div class="step-number">4</div>
+          <h5>Choose Your Platform</h5>
+          <p>Pick the MLM Network Platform or Monthly Contribution Platform — or use both!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Mission & Vision ───────────────────────────────────── -->
+<section class="mission-section" id="mission">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-tag">Our Purpose</div>
+      <h2 class="section-title">Mission &amp; <span>Vision</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-6 reveal">
+        <div class="mission-card">
+          <span class="mv-icon">🎯</span>
+          <h3>Our Mission</h3>
+          <p>To create a powerful digital ecosystem that empowers everyday Nigerians and Africans with real financial tools, earning opportunities, and community support systems.</p>
+          <ul class="mv-list">
+            <li>Reduce poverty in Africa through digital earnings</li>
+            <li>Empower digital entrepreneurs at every level</li>
+            <li>Create sustainable financial opportunities</li>
+            <li>Build trust through transparent operations</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="mission-card vision-card">
+          <span class="mv-icon">🌍</span>
+          <h3>Our Vision</h3>
+          <p>To become Africa's largest and most trusted digital financial empowerment platform — connecting millions of people to life-changing income opportunities.</p>
+          <ul class="mv-list">
+            <li>Become a global fintech and MLM leader</li>
+            <li>Build Africa's largest digital empowerment network</li>
+            <li>Reach 1 million active users by 2027</li>
+            <li>Expand to 10+ African countries</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ────────────────────────────────────────────────── -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="section-tag mx-auto">One-Time Activation</div>
+      <h2 class="section-title mt-3">Start Your Journey for Just</h2>
+      <div class="cta-price"><span>₦</span>1,500</div>
+      <p class="section-subtitle mx-auto mt-3">One-time activation fee unlocks lifetime access to all LaaniPay platforms — telecom services, MLM network, and monthly contributions.</p>
+      <div class="d-flex gap-3 justify-content-center mt-4 flex-wrap">
+        <a href="signup.html" class="btn-primary-custom" style="padding:0.9rem 2.5rem;font-size:1rem;">Get Started Now →</a>
+        <a href="#services" class="btn-neon-custom" style="padding:0.9rem 2rem;">View Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ─────────────────────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-brand">Laani<span style="color:var(--primary)">Pay</span></div>
+        <p class="footer-text">Africa's premier digital financial ecosystem. Empowering entrepreneurs through telecom, MLM, and community savings.</p>
+      </div>
+      <div class="col-lg-2 col-6">
+        <div class="footer-heading">Platform</div>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="mlm.html">MLM Platform</a></li>
+          <li><a href="contribution.html">Contributions</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-6">
+        <div class="footer-heading">Account</div>
+        <ul class="footer-links">
+          <li><a href="signup.html">Register</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="payment.html">Activation</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <div class="footer-heading">Stay Connected</div>
+        <p class="footer-text mb-3">Join our community and get updates on new features and opportunities.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">📘</a>
+          <a href="#" class="social-link">🐦</a>
+          <a href="#" class="social-link">📸</a>
+          <a href="#" class="social-link">💬</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 LaaniPay Ecosystem. All rights reserved.</p>
+      <p>Made with ❤️ in Nigeria 🇳🇬</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+<script>
+  // Update navbar auth buttons
+  document.addEventListener('DOMContentLoaded', () => {
+    const user = JSON.parse(localStorage.getItem('laanipay_user') || 'null');
+    if (user) {
+      document.getElementById('guest-btns').classList.add('d-none');
+      document.getElementById('auth-btns').classList.remove('d-none');
+    }
+  });
+</script>
+</body>
+</html>
