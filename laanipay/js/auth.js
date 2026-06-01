@@ -2,7 +2,7 @@
    LaaniPay — auth.js  (Real Backend Version)
    ============================================================ */
 
-const API = window.LAANIPAY_API || 'https://laanipay-api.onrender.com/api';
+const API = window.LAANIPAY_API || 'https://laanipay-full-snkk.onrender.com/api';
 
 const getToken  = ()     => localStorage.getItem('lp_token');
 const saveToken = (t, r) => { localStorage.setItem('lp_token', t); localStorage.setItem('lp_refresh', r); };

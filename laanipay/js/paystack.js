@@ -1,6 +1,6 @@
 /* LaaniPay — paystack.js (Real Backend Version) */
 
-const API = window.LAANIPAY_API || 'https://laanipay-api.onrender.com/api';
+const API = window.LAANIPAY_API || 'https://laanipay-full-snkk.onrender.com/api';
 
 function initPayment() {
   const payBtn = document.getElementById('pay-btn');
